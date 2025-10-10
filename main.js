@@ -92,10 +92,23 @@ let AbsolutelyHilariousThings = [
 	"meowing at code",
 	"slamming my keyboard",
 	"lovely.",
+	"706c656173652074657874206d6520736F6d6520646179",
 	"I am Yuzaki Nasa and I'll reach the speed to light faster than NASA",
 	"look me up on my anime list.",
 	"i both watch and don't watch a lot of anime.",
-	"656f616173696e6d6e47"
+	"656f616173696e6d6e47",
+	"6d6c6e",
+	"im sorry.",
+	"i need to make a new website some day",
+	"i actually started doing my homework",
+	"thank you",
+	"hell nah",
+	"hahah if you actually manage to see this, send me a dm",
+	"idk why but i set my vsc discord thingie to say meowing at code years ago and its still that way...",
+	"7468657365207765726520746865206265737420312e35207965617273206f66206D79206c6966652e20692077696c6c206d69737320796f7520666F72657665722e",
+	"Toriime <3",
+	"TABITABI",
+	"MATATABIIII!!!!"
 ]
 
 const Subtitle = document.getElementById('subtitle')
