@@ -48,11 +48,6 @@ let AbsolutelyHilariousThings = [
 	"code was just made to break.",
 	"/hlep (take that discord)",
 	"FRIENDS!!!!",
-	"t****",
-	"*e***",
-	"**r**",
-	"***r*",
-	"****y",
 	"easter eggs exist",
 	"<a href=\"https://dev.genshin.click\">the most complex clicker ever (soon)</a>",
 	"why do homework when you can do nothing",
@@ -108,7 +103,17 @@ let AbsolutelyHilariousThings = [
 	"7468657365207765726520746865206265737420312e35207965617273206f66206D79206c6966652e20692077696c6c206d69737320796f7520666F72657665722e",
 	"Toriime <3",
 	"TABITABI",
-	"MATATABIIII!!!!"
+	"MATATABIIII!!!!",
+	"S",
+	"i work at mcdonalds now lmao",
+	"huss huss huss",
+	"lowkey not tuff",
+	"love you all, dear friends",
+	"pusheen",
+	"i love cats",
+	"aSBmZWxsIGluIGxvdmUgYWdhaW4=",
+	"YXJkbmFz",
+	"SSBsb3ZlIHRoYXQgZXZlbnR1YWxseSBzb21lb25lIHdpbGwgZmluZCB0aGlzIGFuZCB5ZWxsIGF0IG1l"
 ]
 
 const Subtitle = document.getElementById('subtitle')
@@ -150,8 +155,7 @@ const KBEasterEggs = {
 					this.eedata.stage++
 					return
 				case 1:
-					Title.innerHTML = `<iframe width="560" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ?controls=0&autoplay=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`
-					SubTitle.innerHTML = `"you got what you asked for."`
+					SubTitle.innerHTML = `"some things are left the way there always were."`
 					SubTitle.style.display = 'none'
 					return
 				default:
